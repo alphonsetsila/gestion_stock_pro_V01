@@ -1,0 +1,186 @@
+:root {
+    --primary: #4e54c8;
+    --primary-light: #6a6fd6;
+    --primary-dark: #3f43a5;
+    --secondary: #8f94fb;
+    --accent: #a68efd;
+    --success: #6cce7d;
+    --warning: #ffcc5c;
+    --danger: #ff6b6b;
+    --light: #f8f9fe;
+    --dark: #2c2f4c;
+}
+
+body {
+    background-color: #f0f2ff;
+    color: #4a4a6e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    box-shadow: 0 4px 15px rgba(78, 84, 200, 0.3);
+}
+
+.sidebar {
+    background: linear-gradient(to bottom, var(--primary-dark), var(--primary));
+    color: white;
+    height: calc(100vh - 56px);
+    position: sticky;
+    top: 56px;
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    padding: 0.8rem 1rem;
+    border-left: 3px solid transparent;
+    transition: all 0.3s;
+}
+
+.sidebar .nav-link:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-left: 3px solid var(--accent);
+}
+
+.sidebar .nav-link.active {
+    color: white;
+    border-left: 3px solid var(--accent);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .nav-link i {
+    margin-right: 10px;
+    color: var(--accent);
+}
+
+.card-dashboard {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 5px 15px rgba(143, 148, 251, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+}
+
+.card-dashboard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(143, 148, 251, 0.3);
+}
+
+.card-primary {
+    background: linear-gradient(45deg, var(--primary), var(--primary-light));
+    color: white;
+}
+
+.card-success {
+    background: linear-gradient(45deg, var(--success), #84e295);
+    color: white;
+}
+
+.card-warning {
+    background: linear-gradient(45deg, var(--warning), #ffd97c);
+    color: white;
+}
+
+.card-danger {
+    background: linear-gradient(45deg, var(--danger), #ff8c8c);
+    color: white;
+}
+
+.stats-icon {
+    font-size: 2.5rem;
+    opacity: 0.7;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+}
+
+.btn-primary {
+    background: linear-gradient(to right, var(--primary), var(--primary-light));
+    border: none;
+    box-shadow: 0 4px 10px rgba(78, 84, 200, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, var(--primary-dark), var(--primary));
+    box-shadow: 0 6px 15px rgba(78, 84, 200, 0.4);
+}
+
+.btn-success {
+    background: linear-gradient(to right, var(--success), #84e295);
+    border: none;
+}
+
+.btn-warning {
+    background: linear-gradient(to right, var(--warning), #ffd97c);
+    border: none;
+}
+
+.btn-danger {
+    background: linear-gradient(to right, var(--danger), #ff8c8c);
+    border: none;
+}
+
+.table-responsive {
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(143, 148, 251, 0.15);
+    overflow: hidden;
+}
+
+.table thead {
+    background: linear-gradient(to right, var(--primary), var(--primary-light));
+    color: white;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(143, 148, 251, 0.1);
+}
+
+.badge-low {
+    background-color: var(--danger);
+}
+
+.badge-medium {
+    background-color: var(--warning);
+    color: #4a4a6e;
+}
+
+.badge-high {
+    background-color: var(--success);
+}
+
+.modal-header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+}
+
+.pagination .page-item .page-link {
+    color: var(--primary);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.form-control:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 0.25rem rgba(78, 84, 200, 0.25);
+}
+
+.form-select:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 0.25rem rgba(78, 84, 200, 0.25);
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        height: auto;
+        position: relative;
+        top: 0;
+    }
+    
+    .stats-icon {
+        font-size: 2rem;
+    }
+}
